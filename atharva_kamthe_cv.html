@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atharva Kamthe - Career Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans leading-relaxed">
+
+    <!-- 
+      Infographic Narrative Plan:
+      1.  Hero: Hook with a "Big Number" (5+ Years Experience) and title.
+      2.  Summary: Present the professional summary as the core identity.
+      3.  Skillset Analysis: Use horizontal bar charts to visualize and compare technical software skills vs. core competencies.
+      4.  Key Impact Areas: Use a donut chart to show the composition of his current role (Leadership vs. Strategy vs. Design).
+      5.  Career Trajectory: A vertical HTML/CSS timeline to visualize his rapid role progression from 2019 to Present.
+      6.  Language Proficiency: Use an HTML/CSS pictograph to display language skills.
+      7.  Education & Contact: Conclude with his education and a clear CTA.
+    -->
+    <!-- 
+      Selected Color Palette: Brilliant Blues
+      Primary: #00449E (Headers, Dark Text)
+      Secondary: #005BC0 (Chart 1, Accents)
+      Tertiary: #0072E8 (Chart 2)
+      Quaternary: #419AFF (Chart 3)
+      Accent: #82C1FF (Light Accents)
+      Base: #FFFFFF (Cards), #F3F4F6 (Background)
+    -->
+    <!-- 
+      Visualization Choices:
+      - 5+ Years Experience: Goal(Inform), Choice(Single Big Number), Method(Styled HTML/Tailwind). NO SVG.
+      - Design Software Skills: Goal(Compare), Choice(Bar Chart), Method(Chart.js Canvas). NO SVG.
+      - Core Competencies: Goal(Compare), Choice(Bar Chart), Method(Chart.js Canvas, with label wrapping). NO SVG.
+      - Key Impact Areas: Goal(Compare Composition), Choice(Donut Chart), Method(Chart.js Canvas). NO SVG.
+      - Career Trajectory: Goal(Change Over Time), Choice(Timeline), Method(Structured HTML/CSS with Tailwind). NO SVG.
+      - Language Proficiency: Goal(Inform/Compare), Choice(Pictograph), Method(HTML/CSS with Unicode characters). NO SVG.
+      
+      Confirmation: NEITHER Mermaid JS NOR SVG were used in this file.
+    -->
+
+    <div class="max-w-6xl mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12 pt-8">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#00449E] mb-4">The Anatomy of a Design Leader</h1>
+            <p class="text-xl md:text-2xl text-gray-700">Visualizing the 5-Year Career of Atharva Kamthe</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div class="md:col-span-1 bg-white rounded-lg shadow-md p-6 flex flex-col justify-center items-center text-center">
+                <span class="text-7xl md:text-8xl font-extrabold text-[#005BC0]">5+</span>
+                <span class="text-2xl font-semibold text-gray-800 mt-2">Years of Experience</span>
+                <p class="text-gray-600 mt-2">From Intern to Marketing Team Lead</p>
+            </div>
+            <div class="md:col-span-2 bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00449E] mb-4">Professional Summary</h2>
+                <p class="text-lg text-gray-700">
+                    A creative graphic designer with 5+ years of experience in leading design teams, managing projects, and delivering impactful visuals. Skilled in innovation, team mentoring, and meeting deadlines with precision.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00449E] mb-4 text-center">Technical Design Toolkit</h2>
+                <p class="text-center text-gray-600 mb-6">Proficiency in core design software.</p>
+                <div class="chart-container" style="height: 250px;">
+                    <canvas id="skillsChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00449E] mb-4 text-center">Core Competencies</h2>
+                <p class="text-center text-gray-600 mb-6">A blend of creative and strategic skills.</p>
+                <div class="chart-container" style="height: 350px;">
+                    <canvas id="competencyChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold text-[#00449E] mb-8 text-center">Career Trajectory: A 5-Year Climb</h2>
+            <div class="relative pl-8">
+                <div class="absolute left-[1.125rem] top-0 h-full w-1 bg-[#82C1FF] rounded"></div>
+
+                <div class="mb-10 relative">
+                    <div class="absolute left-[-24px] top-1 h-6 w-6 bg-[#00449E] rounded-full border-4 border-white shadow"></div>
+                    <div class="pl-2">
+                        <h3 class="text-xl font-bold text-[#00449E] mb-1">Marketing Team Lead</h3>
+                        <p class="text-md font-semibold text-gray-700">Virkar Developers (2023 – Present)</p>
+                        <ul class="list-disc pl-5 mt-2 text-gray-600">
+                            <li>Led a design team in brainstorming, conceptualizing, and executing creative projects.</li>
+                            <li>Mentored junior designers, delegated tasks, and conducted design reviews.</li>
+                            <li>Developed and executed strategic marketing campaigns, increasing brand awareness.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mb-10 relative">
+                    <div class="absolute left-[-24px] top-1 h-6 w-6 bg-[#005BC0] rounded-full border-4 border-white shadow"></div>
+                    <div class="pl-2">
+                        <h3 class="text-xl font-bold text-[#005BC0] mb-1"> Associate Graphic Designer</h3>
+                        <p class="text-md font-semibold text-gray-700">Affinity Express (2022 – 2023)</p>
+                        <ul class="list-disc pl-5 mt-2 text-gray-600">
+                            <li>Managed print vertical, delivering daily ads for publication in Canada and the U.S.</li>
+                            <li>Collaborated with a cross-functional team to clear backlogs and meet all deadlines.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mb-10 relative">
+                    <div class="absolute left-[-24px] top-1 h-6 w-6 bg-[#0072E8] rounded-full border-4 border-white shadow"></div>
+                    <div class="pl-2">
+                        <h3 class="text-xl font-bold text-[#0072E8] mb-1">Graphic Designer</h3>
+                        <p class="text-md font-semibold text-gray-700">Sakshi Creations (2021 – 2022)</p>
+                        <ul class="list-disc pl-5 mt-2 text-gray-600">
+                            <li>Partnered with the marketing team to produce creative concepts for diverse clients.</li>
+                            <li>Designed key visual assets for major clients like Thorat's Barbeque Misal.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mb-10 relative">
+                    <div class="absolute left-[-24px] top-1 h-6 w-6 bg-[#419AFF] rounded-full border-4 border-white shadow"></div>
+                    <div class="pl-2">
+                        <h3 class="text-xl font-bold text-[#419AFF] mb-1">Graphic Designer</h3>
+                        <p class="text-md font-semibold text-gray-700">Winner Institute (2020 – 2021)</p>
+                        <ul class="list-disc pl-5 mt-2 text-gray-600">
+                            <li>Designed graphics for offline marketing layouts and performed high-quality photo editing.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mb-10 relative">
+                    <div class="absolute left-[-24px] top-1 h-6 w-6 bg-[#82C1FF] rounded-full border-4 border-white shadow"></div>
+                    <div class="pl-2">
+                        <h3 class="text-xl font-bold text-[#82C1FF] mb-1">Junior Graphic Designer Intern</h3>
+                        <p class="text-md font-semibold text-gray-700">Passionoid Design Studios (2019 – 2020)</p>
+                        <ul class="list-disc pl-5 mt-2 text-gray-600">
+                            <li>Supported the team in creating branding materials, social media, and print layouts.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00449E] mb-4 text-center">Key Impact Areas</h2>
+                <p class="text-center text-gray-600 mb-6">Distribution of focus in his current leadership role.</p>
+                <div class="chart-container" style="height: 300px;">
+                    <canvas id="impactChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-6 flex flex-col justify-center">
+                <h2 class="text-2xl font-bold text-[#00449E] mb-6 text-center">Language Proficiency</h2>
+                
+                <div class="mb-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-lg font-medium text-gray-700">Marathi (Native)</span>
+                        <span class="text-2xl text-[#005BC0]">●●●●●</span>
+                    </div>
+                    <p class="text-sm text-gray-500">Native fluency</p>
+                </div>
+
+                <div class="mb-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-lg font-medium text-gray-700">English (Fluent)</span>
+                        <span class="text-2xl text-[#005BC0]">●●●●●</span>
+                    </div>
+                    <p class="text-sm text-gray-500">Professional fluency</p>
+                </div>
+
+                <div class="mb-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-lg font-medium text-gray-700">Japanese (N4)</span>
+                        <span>
+                            <span class="text-2xl text-[#005BC0]">●●●</span><span class="text-2xl text-gray-300">●●</span>
+                        </span>
+                    </div>
+                    <p class="text-sm text-gray-500">Conversational (N4 Certified, Pursuing N3)</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="bg-white rounded-lg shadow-md p-8 text-center">
+            <h2 class="text-2xl font-bold text-[#00449E] mb-4">Education & Contact</h2>
+            <p class="text-lg text-gray-700 mb-2">
+                <strong>Indo Japanese Association, Pune</strong>
+                <br>Diploma in Japanese (N4) & Pursuing N3
+            </p>
+            <p class="text-lg text-gray-700 mt-6">
+                Let's connect and create something impactful.
+            </p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <span class="text-gray-800">atharva.kamthe1998@email.com</span>
+                <span class="text-gray-800">|</span>
+                <span class="text-gray-800">+91 8484968799</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+
+            const commonPluginOptions = {
+                legend: {
+                    position: 'bottom',
+                    labels: {
+                        font: {
+                            size: 14
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            };
+
+            const softwareCtx = document.getElementById('skillsChart').getContext('2d');
+            new Chart(softwareCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Photoshop', 'Illustrator', 'InDesign', 'Adobe XD'],
+                    datasets: [{
+                        label: 'Proficiency',
+                        data: [95, 90, 85, 80],
+                        backgroundColor: '#005BC0',
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            max: 100
+                        }
+                    },
+                    plugins: {
+                        ...commonPluginOptions,
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+
+            const competencyCtx = document.getElementById('competencyChart').getContext('2d');
+            new Chart(competencyCtx, {
+                type: 'bar',
+                data: {
+                    labels: [
+                        'Team Leadership', 
+                        ['Project', 'Management'], 
+                        ['Marketing', 'Strategy'], 
+                        'Graphic Design',
+                        ['Brand', 'Development'], 
+                        ['Print & Digital', 'Design'], 
+                        ['Market', 'Research']
+                    ],
+                    datasets: [{
+                        label: 'Competency',
+                        data: [95, 90, 90, 95, 85, 85, 80],
+                        backgroundColor: '#0072E8',
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            max: 100
+                        }
+                    },
+                    plugins: {
+                        ...commonPluginOptions,
+                         legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+
+            const impactCtx = document.getElementById('impactChart').getContext('2d');
+            new Chart(impactCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Team Leadership', 'Marketing Strategy', 'Design Execution'],
+                    datasets: [{
+                        data: [40, 35, 25],
+                        backgroundColor: [
+                            '#00449E',
+                            '#0072E8',
+                            '#419AFF'
+                        ],
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        ...commonPluginOptions
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
